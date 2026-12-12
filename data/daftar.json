@@ -1,0 +1,36 @@
+[
+  {
+    "Name": "xDinZz",
+    "NomorBot": [
+      "6281390655891"
+    ],
+    "Access": true
+  },
+  {
+    "Name": "ZunaaBotz",
+    "NomorBot": [
+      "6282234595687"
+    ],
+    "Access": true
+  },
+  {
+    "Name": "xDinZz",
+    "NomorBot": [
+      "6283869140507",
+      "6282234595687",
+      "6281390655891"
+    ],
+    "Access": true,
+    "PesanTolak": [
+      "Nomor {nomor} belum terdaftar.",
+      "Hubungi owner untuk beli akses.",
+      "Telegram: t.me/zunaa012",
+      "WhatsApp: 6281390655891"
+    ]
+  },
+  {
+    "Name": "",
+    "NomorBot": [],
+    "Access": true
+  }
+]
